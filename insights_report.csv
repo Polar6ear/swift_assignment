@@ -1,0 +1,5 @@
+insight,COD,Prepaid,"Bangalore, KA","Mumbai, MH","Delhi, DL","Goa, GA","Pune, MH","Hyderabad, TS",correlation
+Average delivery days by payment type,4.49,3.61,,,,,,,
+Top 5 pickup city-states,,,86.0,7.0,4.0,1.0,1.0,,
+Top 5 drop city-states,,,6.0,15.0,7.0,,9.0,11.0,
+Correlation between shipment weight and days taken,,,,,,,,,0.0
